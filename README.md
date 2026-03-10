@@ -1,5 +1,6 @@
 # Auth API
 
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
 ![.NET](https://img.shields.io/badge/.NET-ASP.NET%20Core-blue)
 ![C#](https://img.shields.io/badge/C%23-Backend-green)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)
@@ -37,15 +38,7 @@ This project demonstrates how to implement **token-based authentication**, prote
 # Application Flow
 
 ```
-Client
-   ↓
-Controller
-   ↓
-Service
-   ↓
-Entity Framework Core
-   ↓
-PostgreSQL
+Client > Controller > Service > Entity Framework Core > PostgreSQL
 ```
 
 ---
@@ -55,20 +48,21 @@ PostgreSQL
 ```
 AuthApi
 │
-├── Controllers
+├── Controllers/
 │   ├── AuthController.cs
 │   └── UserController.cs
 │
-├── Data
+├── Data/
 │   └── AppDbContext.cs
 │
-├── Models
+├── Models/
 │   └── User.cs
 │
-├── Services
+├── Services/
 │   └── JwtService.cs
 │
 └── Program.cs
+
 ```
 
 ---
@@ -131,17 +125,19 @@ http://localhost:xxxx/swagger
 
 ## Swagger Interface
 
-Add a screenshot of your Swagger page here.
+![Swagger Interface](docs/swagger.png)
 
-Example:
+## Authentication
 
-```
-docs/swagger.png
-```
+![Swagger Auth](docs/Auth.png)
 
-Then reference it:
+## Login
 
-![Swagger Screenshot](docs/swagger.png)
+![Swagger Login](docs/login.png)
+
+## Endpoint
+
+![Swagger EP](docs/endpoint.png)
 
 ---
 
@@ -213,4 +209,4 @@ This project was built to practice:
 
 # Author
 
-Lucas Santos  
+Lucas Albuquerque 
